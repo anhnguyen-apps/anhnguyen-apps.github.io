@@ -1,1 +1,91 @@
-<!doctype html><html lang="en"><title>Harbor Rush — Support</title><meta charset="utf-8"><meta name="viewport" content="width=device-width"><style>body{max-width:780px;margin:40px auto;padding:20px;font:18px/1.6 system-ui;color:#123348;background:#eff9fc}a{color:#006c88}h1{line-height:1.2}</style><h1>Harbor Rush: Traffic Puzzle</h1><p>Plan ferry trips, clear traffic puzzles and build a coastal city.</p><p>Hold a vehicle to preview its route. Release to drive. Drag away to cancel. Buses and trucks need two ferry spaces.</p><p>For help, email <a href="mailto:anh.nguyen287@gmail.com">anh.nguyen287@gmail.com</a> with your device model, app version and pier number.</p><p><a href="privacy/">Privacy policy / Chính sách quyền riêng tư</a></p><h2>Hỗ trợ tiếng Việt</h2><p>Giữ xe để xem đường đi, thả để chạy, kéo ra xa để hủy. Khi báo lỗi, vui lòng gửi mẫu máy, phiên bản và số bến qua email trên.</p></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harbor Rush: Traffic Puzzle — How to play / Hướng dẫn chơi</title>
+<meta name="description" content="Learn to clear your first pier in Harbor Rush. Hướng dẫn đưa xe lên phà, dùng khu chờ và chọn đúng chuyến.">
+<link rel="icon" href="icon-512.png">
+<script>
+const choice=new URLSearchParams(location.search).get('lang')
+if(choice==='vi'||(!choice&&navigator.language.startsWith('vi')))document.documentElement.lang='vi'
+</script>
+<style>
+*{box-sizing:border-box}
+html[lang=en] [lang=vi],html[lang=vi] [lang=en]{display:none}
+body{margin:0;font:17px/1.55 system-ui,sans-serif;color:#102f48;background:#f1faf9}
+nav,section,footer,header>div{width:min(1040px,90%);margin:auto}
+nav,nav a{display:flex;align-items:center;gap:12px}
+nav{padding:15px 0;font-weight:800}
+nav img{border-radius:12px}
+a{color:#006174;text-underline-offset:4px}
+nav a{margin-left:auto}
+header{background:radial-gradient(circle at 76% 50%,#00848d,transparent 44%),linear-gradient(145deg,#07314a,#064d68);color:white}
+header>div{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;padding:54px 0;gap:32px}
+header img{display:block;width:min(100%,262px);height:auto;border-radius:32px;box-shadow:0 20px 45px #001b3666;border:5px solid #09344e;margin:auto}
+h1,h2,h3{line-height:1.14;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,68px);margin:16px 0}
+h2{font-size:clamp(29px,4vw,42px);margin:0 0 24px}
+h3{font-size:22px;margin:20px 0 10px}
+strong{color:#86f7db;letter-spacing:.12em;font-size:14px}
+em{color:#ffda62;font-style:normal}
+header p{font-size:20px;color:#dcfafa;max-width:450px}
+header a{display:inline-block;padding:13px 24px;background:#ffdb60;border-radius:32px;font-weight:800;color:#143348;text-decoration:none;box-shadow:0 5px #df9426;margin-top:8px}
+section{padding:54px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+article{background:white;border-radius:24px;padding:25px;box-shadow:0 5px 18px #0035490b}
+article b{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#b9f6e6;color:#045755;font-size:22px}
+article:last-child b{background:#ffe496;color:#513500}
+article p,details p{margin:0;color:#37586c}
+details{border-bottom:1px solid #bedcdd;padding:17px 0}
+summary{cursor:pointer;font-weight:750;font-size:19px}
+details p{padding-top:10px;max-width:760px}
+footer{padding:44px 0;font-size:16px}
+@media(max-width:720px){.grid,header>div{grid-template-columns:1fr}header>div{padding:36px 0;text-align:center}header p{margin:15px auto;font-size:17px}header img{width:220px}section{padding-top:36px}nav{font-size:15px}article b{float:left;margin-right:14px}h3{margin:8px 0 18px}}
+</style>
+</head>
+<body>
+<nav><img width="40" height="40" src="icon-512.png" alt="">Harbor Rush
+<a lang="en" href="?lang=vi">Tiếng Việt</a><a lang="vi" href="?lang=en">English</a></nav>
+<main>
+<header><div>
+<div lang="en"><strong>PIER 01 · HOW TO PLAY</strong>
+<h1>Clear a path for the <em>gold vehicle.</em></h1>
+<p>It boards first. Look at its arrow, then move the vehicles blocking its route into the waiting bays.</p>
+<a href="#steps">Learn in 3 steps ↓</a></div>
+<div lang="vi"><strong>BẾN 01 · HƯỚNG DẪN CHƠI</strong>
+<h1>Mở đường cho <em>xe vàng.</em></h1>
+<p>Xe vàng phải lên phà trước. Nhìn theo mũi tên trên xe để tìm những xe đang chắn đường và đưa chúng vào khu chờ.</p>
+<a href="#steps">Xem 3 bước chơi ↓</a></div>
+<a class="shot" lang="en" href="en-US.jpg" style="background:none;box-shadow:none;padding:0;margin:0"><img width="577" height="1250" src="en-US.jpg" alt="Enlarge Pier 1. The gold vehicle points right toward a purple car."></a>
+<a class="shot" lang="vi" href="vi.jpg" style="background:none;box-shadow:none;padding:0;margin:0"><img width="577" height="1250" src="vi.jpg" alt="Phóng to Bến 1. Xe vàng chỉ sang phải, phía trước là xe tím."></a>
+</div></header>
+<section id="steps">
+<div lang="en"><h2>Your first crossing</h2><div class="grid">
+<article><b>1</b><h3>Preview the route</h3><p>Hold the circled vehicle to see where it will go. Release to drive, or drag away before lifting your finger to cancel.</p></article>
+<article><b>2</b><h3>Move the blocker</h3><p>In the picture, the purple car blocks the gold vehicle. Tap the purple car to send it up into a waiting bay. Save the other bay for later.</p></article>
+<article><b>3</b><h3>Board the ferry</h3><p>Tap the gold vehicle once its path is clear. Keep sending vehicles until the pier is empty. Check the remaining deck space before choosing a long vehicle.</p></article>
+</div></div>
+<div lang="vi"><h2>Chuyến phà đầu tiên</h2><div class="grid">
+<article><b>1</b><h3>Xem đường đi</h3><p>Nhấn giữ xe trong vòng sáng để xem trước đường đi. Thả tay để xe chạy. Muốn hủy, kéo ngón tay ra xa xe rồi mới thả.</p></article>
+<article><b>2</b><h3>Dời xe chắn đường</h3><p>Trong hình, xe tím chắn ngay trước xe vàng. Chạm xe tím để xe đi lên và vào khu chờ. Giữ ô chờ còn lại cho lượt sau.</p></article>
+<article><b>3</b><h3>Đưa xe lên phà</h3><p>Khi đường đã thông, chạm xe vàng. Tiếp tục đưa các xe còn lại lên phà đến khi hết xe trên bến. Nhớ đếm chỗ trống trước khi chọn xe dài.</p></article>
+</div></div>
+</section>
+<section>
+<div lang="en"><h2>Stuck at a pier?</h2>
+<details><summary>Which vehicle should I move next?</summary><p>Trace the gold vehicle’s route. If the first blocker is also stuck, follow its arrow until you find a vehicle with a clear exit. Tap Hint if you need a suggestion.</p></details>
+<details><summary>Why won’t a bus fit?</summary><p>Buses and trucks take two spaces each. If only one space remains, choose a short car to finish the trip.</p></details>
+<details><summary>Why did the ferry leave early?</summary><p>The red bell marks the last vehicle for that trip. Board other vehicles first to avoid wasting space.</p></details>
+<details><summary>What do the purple numbers mean?</summary><p>Match each number to its trip. For example, a vehicle marked 2 must sail on the second trip. A purple paint colour alone does not indicate a deadline.</p></details>
+<details><summary>Can I play offline?</summary><p>Yes. You can solve puzzles offline. Optional reward videos need an internet connection.</p></details></div>
+<div lang="vi"><h2>Bạn đang mắc ở bến nào?</h2>
+<details><summary>Nên di chuyển xe nào tiếp theo?</summary><p>Lần theo hướng xe vàng. Nếu xe chắn đường cũng bị kẹt, tiếp tục nhìn theo mũi tên của xe đó đến khi tìm được xe có lối ra. Bạn có thể chạm Gợi ý để xem một nước đi.</p></details>
+<details><summary>Vì sao xe buýt không lên được phà?</summary><p>Xe buýt và xe tải đều chiếm hai chỗ. Nếu phà chỉ còn một chỗ, hãy chọn xe ngắn để lấp đầy chuyến này.</p></details>
+<details><summary>Vì sao phà rời bến dù còn chỗ?</summary><p>Xe có chuông đỏ là xe chốt chuyến. Phà đi ngay khi xe này lên. Hãy đưa các xe khác lên trước để tận dụng chỗ trống.</p></details>
+<details><summary>Số màu tím trên xe có ý nghĩa gì?</summary><p>Số màu tím phải trùng với số chuyến. Ví dụ, xe mang số 2 phải đi chuyến thứ hai. Hãy nhìn vào số trên xe, đừng nhầm với màu sơn tím.</p></details>
+<details><summary>Không có mạng có chơi được không?</summary><p>Bạn có thể giải đố khi ngoại tuyến. Video nhận thưởng cần kết nối Internet.</p></details></div>
+</section></main>
+<footer><p lang="en">Need help? Email us your device model, game version and pier number.</p><p lang="vi">Cần hỗ trợ? Hãy gửi email kèm mẫu máy, phiên bản game và số bến.</p>
+<a href="mailto:anh.nguyen287@gmail.com">anh.nguyen287@gmail.com</a> · <a href="privacy/"><span lang="en">Privacy policy</span><span lang="vi">Chính sách quyền riêng tư</span></a></footer>
+</body></html>
