@@ -1,0 +1,62 @@
+<!doctype html>
+<!-- studio-game-guide-v1 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Block Burst: Crystal Puzzle — How to play / Hướng dẫn chơi</title>
+<meta name="description" content="Complete rows and columns on the 8×8 board. · Lấp đầy hàng và cột trên bàn 8×8.">
+<link rel="icon" href="icon-512.png">
+<script>
+const choice=new URLSearchParams(location.search).get('lang')
+if(choice==='vi'||(!choice&&navigator.language.startsWith('vi')))document.documentElement.lang='vi'
+</script>
+<style>
+*{box-sizing:border-box}
+html[lang=en] [lang=vi],html[lang=vi] [lang=en]{display:none}
+body{margin:0;font:17px/1.55 system-ui,sans-serif;color:#102f48;background:#f1faf9}
+nav,section,footer,header>div{width:min(1040px,90%);margin:auto}
+nav,nav a{display:flex;align-items:center;gap:12px}
+nav{padding:15px 0;font-weight:800}
+nav img{border-radius:12px}
+a{color:#006174;text-underline-offset:4px}
+nav a{margin-left:auto}
+header{background:radial-gradient(circle at 76% 50%,#00848d,transparent 44%),linear-gradient(145deg,#07314a,#064d68);color:white}
+header>div{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;padding:54px 0;gap:32px}
+header img{display:block;max-width:100%;max-height:520px;width:auto;height:auto;border-radius:32px;box-shadow:0 20px 45px #001b3666;border:5px solid #09344e;margin:auto}
+h1,h2,h3{line-height:1.14;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,68px);margin:16px 0}
+h2{font-size:clamp(29px,4vw,42px);margin:0 0 24px}
+h3{font-size:22px;margin:20px 0 10px}
+strong{color:#86f7db;letter-spacing:.12em;font-size:14px}
+em{color:#ffda62;font-style:normal}
+header p{font-size:20px;color:#dcfafa;max-width:450px}
+header a{display:inline-block;padding:13px 24px;background:#ffdb60;border-radius:32px;font-weight:800;color:#143348;text-decoration:none;box-shadow:0 5px #df9426;margin-top:8px}
+section{padding:54px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+article{background:white;border-radius:24px;padding:25px;box-shadow:0 5px 18px #0035490b}
+article b{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#b9f6e6;color:#045755;font-size:22px}
+article:last-child b{background:#ffe496;color:#513500}
+article p,details p{margin:0;color:#37586c}
+details{border-bottom:1px solid #bedcdd;padding:17px 0}
+summary{cursor:pointer;font-weight:750;font-size:19px}
+details p{padding-top:10px;max-width:760px}
+footer{padding:44px 0;font-size:16px}
+@media(max-width:720px){.grid,header>div{grid-template-columns:1fr}header>div{padding:36px 0;text-align:center}header p{margin:15px auto;font-size:17px}header img{max-width:100%;max-height:430px}section{padding-top:36px}nav{font-size:15px}article b{float:left;margin-right:14px}h3{margin:8px 0 18px}}
+header .shot{background:none;box-shadow:none;padding:0;margin:0;text-align:center}
+header img{max-width:100%}
+body{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<nav><img width="40" height="40" src="icon-512.png" alt="">Block Burst: Crystal Puzzle
+<a lang="en" href="?lang=vi">Tiếng Việt</a><a lang="vi" href="?lang=en">English</a></nav>
+<main>
+<header><div><div lang="en"><strong>HOW TO PLAY</strong><h1>Complete rows and columns on the 8×8 board.</h1><p>Start with the two gold squares in Classic.</p><a href="#steps">Learn in 3 steps ↓</a></div><div lang="vi"><strong>HƯỚNG DẪN CHƠI</strong><h1>Lấp đầy hàng và cột trên bàn 8×8.</h1><p>Bắt đầu với khối hai ô vàng ở chế độ Cổ điển.</p><a href="#steps">Xem 3 bước chơi ↓</a></div><a class="shot" lang="en" href="play-en.png"><img src="play-en.png" alt="Classic board with two empty gold slots"></a><a class="shot" lang="vi" href="play-vi.png"><img src="play-vi.png" alt="Bàn Cổ điển có hai ô viền vàng"></a></div></header>
+<section id="steps"><div lang="en"><h2>Getting started</h2><div class="grid"><article><b>1</b><h3>Pick a piece</h3><p>Touch a block in the tray.</p></article><article><b>2</b><h3>Aim</h3><p>Drag until the preview covers the gold slots.</p></article><article><b>3</b><h3>Clear</h3><p>Release to fill the row and score points.</p></article></div></div><div lang="vi"><h2>Bắt đầu chơi</h2><div class="grid"><article><b>1</b><h3>Chọn khối</h3><p>Chạm vào một khối trong khay.</p></article><article><b>2</b><h3>Căn vị trí</h3><p>Kéo đến khi hình xem trước phủ lên hai ô viền vàng.</p></article><article><b>3</b><h3>Xóa hàng</h3><p>Thả tay để hoàn thành hàng và ghi điểm.</p></article></div></div></section>
+<section><div lang="en"><h2>Common questions</h2><details><summary>Can I play offline?</summary><p>Yes. Video rewards require a connection.</p></details><details><summary>Where is my score saved?</summary><p>On your device.</p></details><details><summary>How do I switch languages?</summary><p>Open the gear and toggle Vietnamese.</p></details></div><div lang="vi"><h2>Câu hỏi thường gặp</h2><details><summary>Có thể chơi ngoại tuyến không?</summary><p>Có. Video nhận thưởng cần kết nối mạng.</p></details><details><summary>Điểm được lưu ở đâu?</summary><p>Trên thiết bị của bạn.</p></details><details><summary>Đổi ngôn ngữ thế nào?</summary><p>Chạm bánh răng rồi bật hoặc tắt Tiếng Việt.</p></details></div></section>
+</main>
+<footer><p lang="en">Need help? Send your device model, game version and a description of the issue.</p>
+<p lang="vi">Cần hỗ trợ? Hãy gửi mẫu máy, phiên bản game và mô tả vấn đề.</p>
+<a href="mailto:anh.nguyen287@gmail.com">anh.nguyen287@gmail.com</a> · <a href="privacy/"><span lang="en">Privacy policy</span><span lang="vi">Chính sách quyền riêng tư</span></a></footer>
+</body></html>
