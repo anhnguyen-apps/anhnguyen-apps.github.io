@@ -1,0 +1,62 @@
+<!doctype html>
+<!-- studio-game-guide-v1 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chess Coach – Offline Chess &amp; Rescue — How to play / Hướng dẫn chơi</title>
+<meta name="description" content="Play a game. Learn from one move. · Chơi một ván, sửa một nước.">
+<link rel="icon" href="icon-512.png">
+<script>
+const choice=new URLSearchParams(location.search).get('lang')
+if(choice==='vi'||(!choice&&navigator.language.startsWith('vi')))document.documentElement.lang='vi'
+</script>
+<style>
+*{box-sizing:border-box}
+html[lang=en] [lang=vi],html[lang=vi] [lang=en]{display:none}
+body{margin:0;font:17px/1.55 system-ui,sans-serif;color:#102f48;background:#f1faf9}
+nav,section,footer,header>div{width:min(1040px,90%);margin:auto}
+nav,nav a{display:flex;align-items:center;gap:12px}
+nav{padding:15px 0;font-weight:800}
+nav img{border-radius:12px}
+a{color:#006174;text-underline-offset:4px}
+nav a{margin-left:auto}
+header{background:radial-gradient(circle at 76% 50%,#00848d,transparent 44%),linear-gradient(145deg,#07314a,#064d68);color:white}
+header>div{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;padding:54px 0;gap:32px}
+header img{display:block;max-width:100%;max-height:520px;width:auto;height:auto;border-radius:32px;box-shadow:0 20px 45px #001b3666;border:5px solid #09344e;margin:auto}
+h1,h2,h3{line-height:1.14;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,68px);margin:16px 0}
+h2{font-size:clamp(29px,4vw,42px);margin:0 0 24px}
+h3{font-size:22px;margin:20px 0 10px}
+strong{color:#86f7db;letter-spacing:.12em;font-size:14px}
+em{color:#ffda62;font-style:normal}
+header p{font-size:20px;color:#dcfafa;max-width:450px}
+header a{display:inline-block;padding:13px 24px;background:#ffdb60;border-radius:32px;font-weight:800;color:#143348;text-decoration:none;box-shadow:0 5px #df9426;margin-top:8px}
+section{padding:54px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+article{background:white;border-radius:24px;padding:25px;box-shadow:0 5px 18px #0035490b}
+article b{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#b9f6e6;color:#045755;font-size:22px}
+article:last-child b{background:#ffe496;color:#513500}
+article p,details p{margin:0;color:#37586c}
+details{border-bottom:1px solid #bedcdd;padding:17px 0}
+summary{cursor:pointer;font-weight:750;font-size:19px}
+details p{padding-top:10px;max-width:760px}
+footer{padding:44px 0;font-size:16px}
+@media(max-width:720px){.grid,header>div{grid-template-columns:1fr}header>div{padding:36px 0;text-align:center}header p{margin:15px auto;font-size:17px}header img{max-width:100%;max-height:430px}section{padding-top:36px}nav{font-size:15px}article b{float:left;margin-right:14px}h3{margin:8px 0 18px}}
+header .shot{background:none;box-shadow:none;padding:0;margin:0;text-align:center}
+header img{max-width:100%}
+body{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<nav><img width="40" height="40" src="icon-512.png" alt="">Chess Coach – Offline Chess &amp; Rescue
+<a lang="en" href="?lang=vi">Tiếng Việt</a><a lang="vi" href="?lang=en">English</a></nav>
+<main>
+<header><div><div lang="en"><strong>HOW TO PLAY</strong><h1>Play a game. Learn from one move.</h1><p>Play offline against six rivals. Compare Maia human-style moves with Stockfish, review every move and rescue your mistakes.</p><a href="#steps">Learn in 3 steps ↓</a></div><div lang="vi"><strong>HƯỚNG DẪN CHƠI</strong><h1>Chơi một ván, sửa một nước.</h1><p>Đấu offline với sáu đối thủ. So sánh nước Maia giống người với Stockfish, phân tích từng nước và cứu lỗi của bạn.</p><a href="#steps">Xem 3 bước chơi ↓</a></div><a class="shot" lang="en" href="play-en.png"><img src="play-en.png" alt="Choose a chess opponent and a side"></a><a class="shot" lang="vi" href="play-vi.png"><img src="play-vi.png" alt="Chọn đối thủ và màu quân"></a></div></header>
+<section id="steps"><div lang="en"><h2>Getting started</h2><div class="grid"><article><b>1</b><h3>Start a game</h3><p>Choose an opponent and a side, or play with a friend on one device. Hold a piece to see attackers and defenders.</p></article><article><b>2</b><h3>Open Dual AI Coach</h3><p>Compare the played move, Maia’s likely human move and Stockfish’s principal variation. Use Game Review to jump to a mistake.</p></article><article><b>3</b><h3>Unlock a Boss</h3><p>Solve five positions in a Journey chapter. Then solve three in a row to beat its Boss. Return to Daily Rescue for three positions a day. Open Personal Rescue for saved mistakes, Training plan for five drills and Master Challenge for timed practice.</p></article></div></div><div lang="vi"><h2>Bắt đầu chơi</h2><div class="grid"><article><b>1</b><h3>Bắt đầu ván</h3><p>Chọn đối thủ và bên cầm quân hoặc chơi hai người cùng máy. Nhấn giữ một quân để xem ai đang tấn công và bảo vệ.</p></article><article><b>2</b><h3>Mở Dual AI Coach</h3><p>So sánh nước đã đi, nước Maia dự đoán và biến Stockfish. Dùng Phân tích ván để tới đúng điểm sai.</p></article><article><b>3</b><h3>Mở thử thách Boss</h3><p>Giải năm bài trong một chương Hành trình để mở Boss. Giải đúng ba bài liên tiếp để vượt Boss. Mỗi ngày, thử thêm ba thế trong mục ôn tập. Mở Bài cứu ván để ôn lỗi đã lưu, Giáo án để luyện năm bài và Master Challenge để đấu có giờ.</p></article></div></div></section>
+<section><div lang="en"><h2>Common questions</h2><details><summary>How do I try another line?</summary><p>Open Chess Lab from Coach. Paste FEN or a PGN main line and step back to try another move. Image import is experimental and expects a jade app screenshot with White below. Check the board before playing.</p></details><details><summary>What does Finn look for?</summary><p>A missed mate in one, allowing immediate mate or an actual queen loss without an immediate recapture. Only one lesson is selected per game.</p></details><details><summary>Where is my progress?</summary><p>The current game, 20 recent games and personal lessons are saved locally. Removing app data clears these records.</p></details><details><summary>Are the ratings official?</summary><p>No. Maia input ratings are model conditioning bands and the app does not calculate or certify Elo.</p></details></div><div lang="vi"><h2>Câu hỏi thường gặp</h2><details><summary>Thử nhánh khác thế nào?</summary><p>Vào Coach → Chess Lab. Dán FEN hoặc dòng chính PGN, lùi về nước muốn thử rồi đi khác. Nhập ảnh đang thử nghiệm với ảnh chụp bàn xanh ngọc của app, Trắng ở dưới. Kiểm tra lại quân trước khi chơi.</p></details><details><summary>Finn tìm những lỗi nào?</summary><p>Bỏ lỡ chiếu hết trong một nước, để đối thủ chiếu hết ngay hoặc mất hậu mà không thể bắt lại ngay. Mỗi ván chọn tối đa một bài.</p></details><details><summary>Tiến độ lưu ở đâu?</summary><p>Máy lưu ván đang chơi, 20 ván gần đây và các bài cá nhân. Xóa dữ liệu ứng dụng sẽ xóa các mục này.</p></details><details><summary>Mức Elo có chính thức không?</summary><p>Không. Mức nhập Maia chỉ là dải điều kiện của mô hình, ứng dụng chưa tính hoặc chứng nhận Elo.</p></details></div></section>
+</main>
+<footer><p lang="en">Need help? Send your device model, game version and a description of the issue.</p>
+<p lang="vi">Cần hỗ trợ? Hãy gửi mẫu máy, phiên bản game và mô tả vấn đề.</p>
+<a href="mailto:anh.nguyen287@gmail.com">anh.nguyen287@gmail.com</a> · <a href="privacy/"><span lang="en">Privacy policy</span><span lang="vi">Chính sách quyền riêng tư</span></a></footer>
+</body></html>
